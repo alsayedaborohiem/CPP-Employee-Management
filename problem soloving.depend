@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1741103499 source:c:\users\abc\desktop\problem soloving\main.cpp
+	<bits/stdc++.h>
+	<iostream>
+	<algorithm>
+	<string>
+
