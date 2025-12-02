@@ -33,9 +33,9 @@ void get_data(employee arr[], int size)
         else
             arr[i].salary = 1000;
 
-        // في الأول خلي البونص بصفر
+        
         arr[i].bonus = 0;
-        arr[i].total_salary = arr[i].salary; // مؤقتًا = المرتب بس
+        arr[i].total_salary = arr[i].salary; 
     }
 }
 
@@ -83,12 +83,10 @@ int main()
     cin >> size;
  
     employee emps[size];
-    //std::vector<employee> emps(size);
-
+ 
     get_data(emps, size);
 
-    // بدل موظف واحد بس، نطبّق bonus على كل الموظفين بنفس النسبة
-    float percent;
+     float percent;
     cout << "Enter bonus percent (e.g. 0.10 for 10%): ";
     cin >> percent;
 
@@ -97,8 +95,8 @@ int main()
         set_bonus(emps[i], percent);
     }
 
-    // نطبع حسب size مش رقم ثابت
-    print(emps, size);
+     print(emps, size);
 
     return 0;
 }
+
